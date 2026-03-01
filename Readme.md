@@ -3,7 +3,7 @@
 Automatyzacja testów demo sklepu [Sauce Demo](https://www.saucedemo.com/) przy użyciu Selenium i Pytest.  
 Projekt pokazuje podstawowe scenariusze testowe dla logowania, dodawania produktów do koszyka oraz walidacji błędnych danych logowania.
 
----
+
 
 ## 🔹 Technologie
 
@@ -40,6 +40,8 @@ Otwórz raport w przeglądarce:
 
 start raport.html  # Windows
 open raport.html   # Mac
+
+
 🔹 Co testuje framework
 
 Poprawne logowanie wszystkich standardowych użytkowników.
@@ -49,6 +51,8 @@ Negatywne logowanie: różne nieprawidłowe dane + komunikaty błędów.
 Dodawanie produktów do koszyka i sprawdzanie widoczności przycisku „Remove”.
 
 Raporty HTML z wynikami wszystkich testów.
+
+
 
 🔹 Możliwe rozszerzenia
 
@@ -60,7 +64,10 @@ Screenshots przy nieudanych testach
 
 Testy end-to-end w pełnym scenariuszu zakupowym
 
+
+
 🔹 Screenshot raportu
+
 
 
 <img width="1915" height="753" alt="aeb85e97-239c-42e9-bcec-739ab42a1ee1" src="https://github.com/user-attachments/assets/0865312e-6990-423a-bec0-4c160914f8a1" />
