@@ -13,34 +13,11 @@ Projekt pokazuje podstawowe scenariusze testowe dla logowania, dodawania produkt
 - Pytest-HTML (raporty w formacie HTML)  
 - WebDriver Manager (automatyczne pobieranie ChromeDriver)  
 
-## 🔹 Struktura projektu
-
-selenium-saucedemo/
-│
-├─ tests/ # wszystkie testy
-│ ├─ test_login.py # testy logowania poprawnego
-│ ├─ test_login_negative.py # testy negatywne logowania
-│ ├─ test_cart.py # testy dodawania/usuwania produktów
-│
-├─ pages/ # Page Object Model
-│ ├─ base_page.py # podstawowa klasa z metodami click/type
-│ ├─ login_page.py # strona logowania
-│ ├─ inventory_page.py # strona produktów / koszyk
-│
-├─ conftest.py # fixture drivera i logowania
-├─ requirements.txt # wymagane paczki
-├─ README.md
-├─ pytest.ini # (opcjonalnie) konfiguracja markerów
-└─ .gitignore
-
-
----
 
 ## 🔹 Jak uruchomić testy
 
 1. Sklonuj repozytorium:  
-```bash
-git clone https://github.com/TWOJE_KONTO/selenium-saucedemo.git
+git clone https://github.com/IgorP123321/selenium-saucedemo.git
 cd selenium-saucedemo
 
 Stwórz i aktywuj środowisko wirtualne:
@@ -84,4 +61,6 @@ Screenshots przy nieudanych testach
 Testy end-to-end w pełnym scenariuszu zakupowym
 
 🔹 Screenshot raportu
-![alt text](image.png)
+
+
+<img width="1915" height="753" alt="aeb85e97-239c-42e9-bcec-739ab42a1ee1" src="https://github.com/user-attachments/assets/0865312e-6990-423a-bec0-4c160914f8a1" />
